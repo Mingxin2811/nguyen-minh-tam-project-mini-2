@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --font:"Raleway", sans-serif;
+    --color-one: #8261EE;
+    --color-two: #FF589E;
+    --color-bg: #AC60D6;
+    --color-text: #9F9F9F;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font);
+    
+}
+a{
+    text-decoration: none;
+}
