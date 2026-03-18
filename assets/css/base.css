@@ -18,3 +18,40 @@ body{
 a{
     text-decoration: none;
 }
+
+ .inner-head {
+    text-align: center;
+}
+
+
+.inner-head .inner-title {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.inner-head .inner-content {
+    color: #777777;
+    font-size: 16px;
+    max-width: 50%;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Button */
+.box-button {
+    color: #fff;
+    font-size: 16px;
+    background-color: var(--color-one);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 0;
+}
+
+.box-button:hover {
+    background-color: var(--color-two);
+    transition: all 0.6s;
+
+}
+/* Button */
